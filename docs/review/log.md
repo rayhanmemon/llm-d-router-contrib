@@ -3,6 +3,7 @@
 ## 2026-12-29
 
 * **Update**: Recorded in [flow_control_opt_in_feature_gate_posture.md](decisions/flow_control_opt_in_feature_gate_posture.md) and [decisions/index.md](decisions/index.md) that the `flowControl` gate is on by default (`#6178`).
+* **Update**: Route `pkg/epp/internal/scoreindex` with the scheduler in [the review playbook](playbooks/review_a_pull_request.md) for the score buffer change (#6357). Regenerated [the compiled guide](../review_playbook.md).
 
 ## 2026-12-28
 
